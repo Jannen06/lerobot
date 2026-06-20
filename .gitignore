@@ -13,10 +13,10 @@
 # limitations under the License.
 
 ### Environments & Dependencies ###
-.env
-.venv
-env/
-venv/
+# .env
+# .venv
+# env/
+# venv/
 env.bak/
 venv.bak/
 .python-version
